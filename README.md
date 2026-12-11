@@ -1,4 +1,4 @@
-# Estudios de vivienda: Alemania — Aptología (489 estudios)
+# Estudios de vivienda: Alemania — Aptología (492 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -490,4 +490,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [El 11,5 % de los avisos de alquiler en München (Alemania) son copias de otro aviso (diciembre de 2026)](https://aptologia-aptologia-docs-alemania-588479.readthedocs.io/es/latest/avisos-duplicados-alquiler-munich-alemania) — estudio: <https://www.aptologia.com/estudios/avisos-duplicados-alquiler-munich-alemania>
 - [El 4,1 % de los avisos de alquiler en Alemania son copias de otro aviso (diciembre de 2026)](https://aptologia-aptologia-docs-alemania-588479.readthedocs.io/es/latest/avisos-duplicados-alquiler-alemania) — estudio: <https://www.aptologia.com/estudios/avisos-duplicados-alquiler-alemania>
 - [El 4,3 % de los avisos de alquiler en Hamburg (Alemania) son copias de otro aviso (diciembre de 2026)](https://aptologia-aptologia-docs-alemania-588479.readthedocs.io/es/latest/avisos-duplicados-alquiler-hamburg-alemania) — estudio: <https://www.aptologia.com/estudios/avisos-duplicados-alquiler-hamburg-alemania>
+- [Estudios en alquiler en Berlin (Alemania): precio mediano 650 € al mes, 18 € por m² (diciembre de 2026)](https://aptologia-aptologia-docs-alemania-588479.readthedocs.io/es/latest/precio-estudios-alquiler-berlin-alemania) — estudio: <https://www.aptologia.com/estudios/precio-estudios-alquiler-berlin-alemania>
+- [Estudios en alquiler en München (Alemania): precio mediano 1.275 € al mes, 34 € por m² (diciembre de 2026)](https://aptologia-aptologia-docs-alemania-588479.readthedocs.io/es/latest/precio-estudios-alquiler-munich-alemania) — estudio: <https://www.aptologia.com/estudios/precio-estudios-alquiler-munich-alemania>
+- [Habitaciones en alquiler en Alemania: precio mediano 670 € al mes (diciembre de 2026)](https://aptologia-aptologia-docs-alemania-588479.readthedocs.io/es/latest/precio-habitaciones-alquiler-alemania) — estudio: <https://www.aptologia.com/estudios/precio-habitaciones-alquiler-alemania>
 - [Los avisos de alquiler en Alemania que se retiran duran 0 días publicados (mediana, diciembre de 2026)](https://aptologia-aptologia-docs-alemania-588479.readthedocs.io/es/latest/tiempo-publicado-alquiler-alemania) — estudio: <https://www.aptologia.com/estudios/tiempo-publicado-alquiler-alemania>
